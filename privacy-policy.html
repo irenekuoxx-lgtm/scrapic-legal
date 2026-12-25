@@ -23,12 +23,13 @@
 <tr><th>What</th><th>Details</th><th>Why</th></tr>
 <tr><td>Account</td><td>Your email address. If you sign up with email, a password (stored by our sign-in provider as a one-way hash, never in plain text). If you use Sign in with Apple, the email Apple shares with us, which can be a private relay address if you choose “Hide My Email”.</td><td>To sign you in and keep your account.</td></tr>
 <tr><td>Profile</td><td>Your name, @handle, profile color, and when you agreed to the Terms of Use.</td><td>So friends can find and recognize you.</td></tr>
-<tr><td>Photos and captions</td><td>The photos you add, their captions, who can see each one (Public, Friends or Just me), the prompt or theme they belong to, and when you posted them.</td><td>To show your scrapbook and share photos the way you chose.</td></tr>
+<tr><td>Photos and captions</td><td>The photos you add, their captions, who can see each one (Everyone, Friends or Just me), and the result of the automatic photo check, the prompt or theme they belong to, and when you posted them.</td><td>To show your scrapbook and share photos the way you chose.</td></tr>
 <tr><td>Activity</td><td>The days you joined, themes you start or create (title, description, prompts, who you shared them with), friend requests and friends, and the cheers (likes) you give.</td><td>To run challenges, friends and cheers.</td></tr>
 <tr><td>Safety</td><td>The people you block, and reports you send (what you reported, the reason, any details you wrote). When you report a photo we also keep a copy of its caption, its file location and the poster's @handle at that moment.</td><td>To keep blocked people apart and to review reports.</td></tr>
 </table>
 
 <h3>Photos</h3>
+<p><strong>Automatic photo check.</strong> Before anyone else can see a photo you post, Scrapic sends the photo file (and nothing else: not your name, email or caption) to an image moderation service, which checks it for nudity, violence, self-harm and hate symbols. Until the check passes, only you can see the post. If the check finds something the Terms of Use don't allow, the post and its file are deleted. We keep a record of each check's result (scores and categories, not a copy of the photo) for safety reviews; it's deleted when you delete your account.</p>
 <p>Before uploading, Scrapic shrinks each photo and saves it again as a new image on your phone. This removes hidden details stored in the original file, such as location, camera model and time. If a photo can't be processed this way, Scrapic doesn't upload it.</p>
 <p>A photo is uploaded to your private folder as soon as you pick it, so it's ready when you post. Until you post it, only you can open it. Photo files are stored privately and are shown through short-lived links only to people allowed to see the post.</p>
 
@@ -47,7 +48,7 @@
 
 <h2>Who can see what</h2>
 <ul>
-<li><strong>Public</strong> photos can be seen by anyone signed in to Scrapic. Photos for today's or yesterday's daily prompt stay hidden until the viewer joins that day.</li>
+<li><strong>Everyone</strong> photos can be seen by anyone signed in to Scrapic. Photos for today's or yesterday's daily prompt stay hidden until the viewer joins that day.</li>
 <li><strong>Friends</strong> photos can be seen only by people you've accepted as friends.</li>
 <li><strong>Just me</strong> photos can be seen only by you.</li>
 <li>Your name, @handle and color can be seen by people signed in to Scrapic, so they can find you.</li>
@@ -59,6 +60,7 @@
 <h2>Service providers</h2>
 <ul>
 <li><strong>Supabase</strong> hosts Scrapic's database, sign-in and photo storage. The Scrapic project is hosted in Supabase's Paris (EU) region. Supabase processes this data on our behalf to provide the service.</li>
+<li>An <strong>image moderation service</strong> receives each photo you post, only to check it before it's shown to others, and doesn't receive your name, email or caption. It processes photos on our behalf, may use them only to run the check, and must protect them as this policy does.</li>
 <li><strong>Apple</strong> provides Sign in with Apple, if you use it, and delivers the app through the App Store.</li>
 </ul>
 <p>We don't sell your personal information or share it for advertising. We may disclose information if the law requires it, or to protect people from harm.</p>
